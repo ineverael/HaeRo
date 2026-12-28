@@ -6,7 +6,7 @@
 
 ![Ten sam grafik w trzech wyglądach: jasnym, ciemnym i niebieskim](docs/strona/trzy-wyglady.png)
 
-<p align="center"><sub>Jeden grafik, trzy wyglądy. Motyw, kolory i styl kafelków wybierasz sam. Osoby na zdjęciach są zmyślone.</sub></p>
+<p align="center"><sub>Jeden grafik, trzy wyglądy. Motyw, kolory i styl kafelków wybierasz sam. Osoby na zdjęciach są fikcyjne.</sub></p>
 
 ## Zamiast Excela
 
@@ -100,7 +100,7 @@ Zestawienie wypłat zapiszesz w Excelu dla kadr i oznaczysz, co zostało już wy
 
 ![Lista pracowników i karta osoby](docs/strona/duze-pracownicy.png)
 
-Kliknij osobę, a zobaczysz jej saldo, nieobecności i pozostały urlop. Program pamięta historię umów i etatów, a listę zespołu wczyta z Excela.
+Kliknij osobę, a zobaczysz jej saldo, nieobecności i pozostały urlop. Program pamięta historię umów i etatów, a listę zespołu wczyta z Excela. Możesz zacząć od [gotowego wzoru](https://github.com/ineverael/HaeRo/releases/download/v1.4.2/Wzor-importu-pracownikow.xlsx).
 
 ### Wydruki i eksport
 
@@ -137,6 +137,8 @@ Kierownicy mogą pracować na kilku komputerach bez serwera i bez wspólnego pli
 3. Wybierz **Komputer główny** i wpisz hasło administratora: `admin`.
 4. Przejdź krótki kreator i dodaj pracowników, ręcznie albo z Excela.
 
+**Masz listę pracowników w Excelu?** Pobierz [wzór importu pracowników (XLSX)](https://github.com/ineverael/HaeRo/releases/download/v1.4.2/Wzor-importu-pracownikow.xlsx), zastąp przykładowe wiersze swoimi danymi, a potem w zakładce **Pracownicy** kliknij **Importuj z Excela**. Przed zapisem zobaczysz podgląd i poprawisz ewentualne błędy.
+
 ## Pomoc przy wdrożeniu i zmiany dla Twojej firmy
 
 Każda firma układa grafik trochę inaczej. Jeśli HaeRo ma działać u Ciebie, mogę pomóc:
@@ -148,5 +150,6 @@ Każda firma układa grafik trochę inaczej. Jeśli HaeRo ma działać u Ciebie,
 
 ## Warto wiedzieć
 
+- Imiona, nazwiska i wszystkie dane na zdjęciach oraz we wzorze Excela zostały wygenerowane na potrzeby prezentacji. Nie dotyczą prawdziwych osób, a ewentualna zbieżność jest przypadkowa.
 - To pierwsza publiczna wersja. Wcześniej program przez dwa miesiące był testowany w codziennej pracy.
 - Brak ostrzeżenia nie oznacza pełnej kontroli prawnej. Przed wypłatą sprawdź wyniki z kadrami.
